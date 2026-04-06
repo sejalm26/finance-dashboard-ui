@@ -1,0 +1,50 @@
+export const transactions = [
+  { id: 1, date: "2025-09-01", amount: 4500, category: "Salary", type: "income" },
+  { id: 2, date: "2025-09-07", amount: 1300, category: "Food", type: "expense" },
+  { id: 3, date: "2025-09-10", amount: 900, category: "Transport", type: "expense" },
+  { id: 4, date: "2025-09-15", amount: 1600, category: "Shopping", type: "expense" },
+  { id: 5, date: "2025-09-20", amount: 1000, category: "Bills", type: "expense" },
+  { id: 6, date: "2025-09-25", amount: 1800, category: "Freelance", type: "income" },
+
+  { id: 7, date: "2025-10-01", amount: 5000, category: "Salary", type: "income" },
+  { id: 8, date: "2025-10-05", amount: 1200, category: "Food", type: "expense" },
+  { id: 9, date: "2025-10-10", amount: 1400, category: "Bills", type: "expense" },
+  { id: 10, date: "2025-10-14", amount: 1000, category: "Health", type: "expense" },
+  { id: 11, date: "2025-10-18", amount: 800, category: "Subscriptions", type: "expense" },
+  { id: 12, date: "2025-10-22", amount: 2200, category: "Freelance", type: "income" },
+
+  { id: 13, date: "2025-11-01", amount: 4800, category: "Salary", type: "income" },
+  { id: 14, date: "2025-11-06", amount: 1500, category: "Shopping", type: "expense" },
+  { id: 15, date: "2025-11-10", amount: 1200, category: "Travel", type: "expense" },
+  { id: 16, date: "2025-11-15", amount: 1000, category: "Food", type: "expense" },
+  { id: 17, date: "2025-11-20", amount: 900, category: "Bills", type: "expense" },
+  { id: 18, date: "2025-11-22", amount: 2000, category: "Bonus", type: "income" },
+
+  { id: 19, date: "2025-12-01", amount: 5200, category: "Salary", type: "income" },
+  { id: 20, date: "2025-12-05", amount: 1800, category: "Shopping", type: "expense" },
+  { id: 21, date: "2025-12-10", amount: 1000, category: "Transport", type: "expense" },
+  { id: 22, date: "2025-12-15", amount: 1200, category: "Bills", type: "expense" },
+  { id: 23, date: "2025-12-20", amount: 900, category: "Entertainment", type: "expense" },
+  { id: 24, date: "2025-12-25", amount: 3000, category: "Bonus", type: "income" },
+
+  { id: 25, date: "2026-01-01", amount: 5000, category: "Salary", type: "income" },
+  { id: 26, date: "2026-01-06", amount: 1400, category: "Food", type: "expense" },
+  { id: 27, date: "2026-01-10", amount: 900, category: "Transport", type: "expense" },
+  { id: 28, date: "2026-01-15", amount: 1600, category: "Health", type: "expense" },
+  { id: 29, date: "2026-01-20", amount: 2000, category: "Freelance", type: "income" },
+  { id: 30, date: "2026-01-25", amount: 1000, category: "Entertainment", type: "expense" },
+
+  { id: 31, date: "2026-02-01", amount: 5100, category: "Salary", type: "income" },
+  { id: 32, date: "2026-02-05", amount: 1100, category: "Subscriptions", type: "expense" },
+  { id: 33, date: "2026-02-10", amount: 1700, category: "Shopping", type: "expense" },
+  { id: 34, date: "2026-02-15", amount: 1000, category: "Food", type: "expense" },
+  { id: 35, date: "2026-02-20", amount: 1200, category: "Travel", type: "expense" },
+  { id: 36, date: "2026-02-25", amount: 2500, category: "Investment", type: "income" },
+
+  { id: 37, date: "2026-03-01", amount: 5300, category: "Salary", type: "income" },
+  { id: 38, date: "2026-03-06", amount: 1200, category: "Bills", type: "expense" },
+  { id: 39, date: "2026-03-10", amount: 1000, category: "Food", type: "expense" },
+  { id: 40, date: "2026-03-15", amount: 900, category: "Transport", type: "expense" },
+  { id: 41, date: "2026-03-18", amount: 1600, category: "Health", type: "expense" },
+  { id: 42, date: "2026-03-22", amount: 3000, category: "Bonus", type: "income" }
+];
