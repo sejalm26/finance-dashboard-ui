@@ -69,7 +69,7 @@ const PieChartUI = ({ transactions }) => {
                 borderRadius: "10px",
                 color: "white",
               }}
-              formatter={(value) => `₹${value.toLocaleString()}`}
+              formatter={(value) => `$${value.toLocaleString()}`}
             />
 
             <Legend

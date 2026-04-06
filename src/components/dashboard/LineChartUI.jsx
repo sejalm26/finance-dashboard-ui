@@ -71,7 +71,7 @@ const LineChartUI = ({ transactions }) => {
                 borderRadius: "10px",
                 color: "white",
               }}
-              formatter={(value) => `₹${value.toLocaleString()}`}
+              formatter={(value) => `$${value.toLocaleString()}`}
             />
 
             <Legend verticalAlign="top" height={40} wrapperStyle={{ color: "#9CA3AF" }} />

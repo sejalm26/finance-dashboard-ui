@@ -122,7 +122,7 @@ const TransactionsTable = ({ transactions, role }) => {
                       : "text-red-400"
                   }`}
                 >
-                  ₹{t.amount.toLocaleString()}
+                  ${t.amount.toLocaleString()}
                 </td>
 
                 <td className="py-3 px-4">

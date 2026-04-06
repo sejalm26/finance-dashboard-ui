@@ -125,7 +125,7 @@ const InsightsPanel = ({ transactions }) => {
           </span>
 
           <span className="text-red-400 font-semibold text-sm md:text-base">
-            ₹{maxAmount.toLocaleString()}
+            ${maxAmount.toLocaleString()}
           </span>
         </div>
       </div>
@@ -137,14 +137,14 @@ const InsightsPanel = ({ transactions }) => {
         <div className="flex justify-between text-xs md:text-sm">
           <span className="text-gray-400">This Month</span>
           <span className="font-medium">
-            ₹{currentValue.toLocaleString()}
+            ${currentValue.toLocaleString()}
           </span>
         </div>
 
         <div className="flex justify-between text-xs md:text-sm mt-1">
           <span className="text-gray-400">Last Month</span>
           <span className="font-medium">
-            ₹{lastValue.toLocaleString()}
+            ${lastValue.toLocaleString()}
           </span>
         </div>
       </div>
@@ -156,14 +156,14 @@ const InsightsPanel = ({ transactions }) => {
         <div className="flex justify-between">
           <span className="text-gray-400">Avg Expense</span>
           <span className="font-medium">
-            ₹{avgExpense.toLocaleString()}
+            ${avgExpense.toLocaleString()}
           </span>
         </div>
 
         <div className="flex justify-between">
           <span className="text-gray-400">Biggest Expense</span>
           <span className="font-medium">
-            ₹{biggestExpense.toLocaleString()}
+            ${biggestExpense.toLocaleString()}
           </span>
         </div>
       </div>
@@ -186,7 +186,7 @@ const InsightsPanel = ({ transactions }) => {
         <div className="flex justify-between">
           <span className="text-gray-400">Savings</span>
           <span className="font-medium">
-            ₹{savings.toLocaleString()}
+            ${savings.toLocaleString()}
           </span>
         </div>
       </div>
