@@ -1,16 +1,136 @@
-# React + Vite
+# Finance Dashboard UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive finance dashboard built using React that allows users to visualize and understand their financial data through interactive UI components and charts.
 
-Currently, two official plugins are available:
+This project was developed as part of a Frontend Developer Intern assignment to demonstrate frontend development skills such as component structuring, state management, and UI design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Dashboard Overview
+- Summary cards displaying:
+  - Total Income
+  - Total Expenses
+  - Total Balance
+  - Total Transactions
+- Line chart for time-based financial trends
+- Pie chart for category-wise distribution
 
-## Expanding the ESLint configuration
+### Transactions Section
+- Displays transaction details:
+  - Date
+  - Amount
+  - Category
+  - Type (Income / Expense)
+- Functionalities:
+  - Search transactions
+  - Filter transactions
+  - Sort transactions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Role-Based UI (Simulated)
+- Viewer role:
+  - Read-only access
+- Admin role:
+  - UI prepared for extended interaction
+- Role switching implemented via UI control
+
+Note: Add/Edit functionality is not implemented but can be extended.
+
+---
+
+### Insights Section
+- Displays useful financial insights such as:
+  - Highest spending category
+  - Basic spending observations
+
+---
+
+### Responsive Design
+- Layout adapts across different screen sizes
+- Optimized for usability on smaller devices
+
+---
+
+## Tech Stack
+
+- React (Vite)
+- Tailwind CSS
+- Recharts
+- React Hooks (useState)
+- Static mock data
+
+---
+
+## Project Structure
+
+src/
+  components/
+    common/
+      RoleSwitcher.jsx
+    dashboard/
+      SummaryCard.jsx
+      LineChartUI.jsx
+      PieChartUI.jsx
+      InsightsPanel.jsx
+    layout/
+      Header.jsx
+    transactions/
+      TransactionsTable.jsx
+  data/
+    transactions.js
+  App.jsx
+  main.jsx
+  index.css
+
+---
+
+## Application Flow
+
+- Transaction data is stored in a central file (transactions.js)
+- App.jsx processes the data to calculate:
+  - Total income
+  - Total expenses
+  - Net balance
+  - Total number of transactions
+- Processed data is passed to components via props
+- Charts and UI update dynamically based on the data
+
+---
+
+## Design Approach
+
+- Component-based architecture for modular and reusable code
+- Clear separation between UI, logic, and data
+- Focus on simplicity and readability
+- Scalable structure for future enhancements
+
+---
+
+## Setup Instructions
+
+npm install  
+npm run dev  
+
+---
+
+## Requirement Mapping
+
+- Dashboard Overview: Implemented using summary cards, line chart, and pie chart
+- Transactions Section: Includes table with search, filtering, and sorting
+- Role-Based UI: Viewer/Admin toggle implemented (UI-level simulation)
+- Insights Section: InsightsPanel displays key observations
+- State Management: Managed using React useState
+- Responsive UI: Layout adapts across screen sizes
+
+---
+
+## Author
+
+Sejal Mestry
+
+---
+
+## Note
+
+This project is developed for evaluation purposes and focuses on frontend design, data handling, and component structuring.
